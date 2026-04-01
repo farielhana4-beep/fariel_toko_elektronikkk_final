@@ -1,0 +1,129 @@
+/* src/index.css */
+:root {
+  font-family: 'Inter', sans-serif;
+  background-color: #050505;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* Background Mesh Gradient Gelap */
+  background: radial-gradient(circle at top left, #1a1a2e, #000000);
+}
+
+/* --- Tampilan Login --- */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 50px rgba(0, 255, 255, 0.1);
+}
+
+.login-card input {
+  display: block;
+  width: 100%;
+  margin: 15px 0;
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  color: cyan;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* --- Layout Toko --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.shop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+  margin-bottom: 40px;
+}
+
+.brand h1 { margin: 0; color: cyan; text-shadow: 0 0 20px cyan; }
+
+.btn-checkout {
+  background: linear-gradient(45deg, #ff0055, #ff00aa);
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-weight: bold;
+  border-radius: 50px;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-checkout:hover { transform: scale(1.05); box-shadow: 0 0 20px #ff0055; }
+
+/* --- Grid Produk --- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* --- Kartu Produk (ProductCard) --- */
+.product-card {
+  background: #101010;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+  border-color: cyan;
+  box-shadow: 0 10px 30px rgba(0, 255, 255, 0.15);
+}
+
+.img-box {
+  height: 200px;
+  overflow: hidden;
+}
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+.product-card:hover img { transform: scale(1.1); }
+
+.content { padding: 20px; }
+.content h3 { margin: 0 0 10px; font-size: 1.2rem; }
+.price { color: #aaa; font-size: 1.1rem; margin-bottom: 20px; }
+
+.content button {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid cyan;
+  color: cyan;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.content button:hover {
+  background: cyan;
+  color: black;
+  box-shadow: 0 0 15px cyan;
+}
